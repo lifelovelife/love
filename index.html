@@ -1,130 +1,15 @@
 <!DOCTYPE html>
-<html lang="en" style="background: white;">
+<html>
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>nicolle</title>
-    <link rel="icon" type="image/png" href="FAVICON.png">
-    
-    <script src="https://www.youtube.com/iframe_api"></script>
-    
-    <style>
-        * {
-            -webkit-user-drag: none;
-            -webkit-user-select: none;
-            user-select: none;
-        }
-
-        iframe {
-            box-shadow: 1px 6px 15px 0px #884dffde;
-            -webkit-box-shadow: 1px 6px 15px 0px #884dffde;
-            -moz-box-shadow: 1px 6px 15px 0px #884dffde;
-        }
-
-        .instagram-media {
-            width: 100%;
-            margin: 0 !important;
-        }
-
-        img:not(.ayuda) {
-            pointer-events: none;
-        }
-
-        .ayuda {
-            transform: rotate(10deg);
-            transition: .5s ease-out;
-            border-radius: 50%;
-            box-shadow: 1px 8px 15px 0px #0e21ee9e;
-            -webkit-box-shadow: 1px 8px 15px 0px #0e21ee9e;
-            -moz-box-shadow: 1px 8px 15px 0px #0e21ee9e;
-        }
-
-        .ayuda:hover {
-            transform: rotate(240deg);
-        }
-
-        .pee {
-            display: grid;
-            place-items: center;
-            grid-template-columns: repeat(4, 1fr);
-        }
-
-        .cursor {
-            position: fixed;
-            inset: 0;
-            width: 100vw;
-            height: 100vh;
-            pointer-events: none;
-            z-index: 999999;
-        }
-
-        .huella {
-            position: absolute;
-            width: 120px;
-            height: 120px;
-            background-image: url("HUELLAS.png");
-            background-size: contain;
-            background-position: center;
-            background-repeat: no-repeat;
-            pointer-events: none;
-            animation: vanish .7s ease-out forwards;
-            z-index: 999999;
-        }
-
-        @keyframes vanish {
-            from {
-                opacity: .3;
-                transform: translate(-50%, -50%) scale(1);
-            }
-            to {
-                opacity: 0;
-                transform: translate(-50%, -50%) scale(0.5);
-            }
-        }
-    </style>
+    <link rel="icon" type="image/png" href="">
+    <title>Nicolle</title>
+    <link rel="stylesheet" href="estilo.css">
 </head>
 
-<body style="cursor: none !important; background: #defe3f98; margin: 0; overflow-x: hidden;">
-    <div class="cursor"></div>
-    <!--
-        <img src="DANCING_BANANA.gif" style="height: 160px; position: fixed; top: 0; left: 0;">
-        <iframe width=100" height="100" scrolling="no" frameborder="no" allow="encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2105546394&color=%23884dff&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false" style="position: fixed; top: 160px; left: 32px;"></iframe>
-    -->
-
-    <img src="ESPACIO.jpg" style="width: 100vw; height: 100vh; position: fixed; mix-blend-mode: color-dodge; z-index: 5;">
-
-    <a href="https://www.instagram.com/kafu1988canal/" target="_blank"><img class="ayuda" src="AYUDA.png" style="width: 140px; position: fixed; bottom: 60px; right: 3%; z-index: 6;"></a>
-
-        <div class="pee">
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DctRZMSKUYP/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DctWVS_qdx2/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DctYODyqU0W/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dc1NNCfCTwp/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DcwcfoaKHib/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DcyYVgtKKcV/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dc3oqGDKnyV/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dc4CJ3nq-9C/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dc6JQAjqKni/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dc1JWnYoK_Q/?utm_source=ig_embed&amp;utm_campaign=loading"></blockquote>
-    </div>
-    <script async src="//www.instagram.com/embed.js"></script>
-
-    <script>
-        document.addEventListener('mousemove', (e) => {
-            const contenedor = document.querySelector('.cursor');
-            if (!contenedor) return;
-            
-            const punto = document.createElement('div');
-            punto.classList.add('huella');
-            punto.style.left = `${e.clientX}px`;
-            punto.style.top = `${e.clientY}px`;
-
-            contenedor.appendChild(punto);
-
-            setTimeout(() => {
-                punto.remove();
-            }, 600);
-        });
-    </script>
+<body>
+    
 </body>
 </html>
