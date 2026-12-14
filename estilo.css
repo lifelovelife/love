@@ -1,0 +1,19 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  background: url('cbg.gif') no-repeat;
+  background-size: 100% 100%;
+}
+
+/*
+tomato
+orange
+plum
+olive
+orchid
+cornflowerblue
+mediumseagreen
+khaki
+*/
